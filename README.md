@@ -36,3 +36,6 @@ Select a chapter, midterm or cumulative final, then click **Generate questions &
 - Native HTML MathML provides math glyphs, exponents, chemical subscripts and stacked fractions in supported browsers; no CDN, TeX runtime or additional library is needed. The site retains its existing documentation-style inline formula surface.
 - Each chapter assignment has 15 questions, midterms 40 and cumulative finals 64. Questions mix parameterized numeric problems, multiple choice and sampled written-response items from the existing course bank. Exact prompt duplicates are rejected within a chapter set.
 - Questions are hidden until native print preview; matching answer keys and reprints use the same generated set. Some concept questions recur across sets.
+
+## Study notes
+All 48 teaching lessons and 16 chapter overviews include a native study-notes accordion immediately after the summary. Open the linked standalone `notes/` page in a new tab to print or save as PDF. Notes preserve the original mathematical markup, examples, sources and review answers; the teaching lesson notes also contain topic-specific study prompts. The sheets work without JS using the browser print command.
