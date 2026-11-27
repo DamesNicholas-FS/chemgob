@@ -1,0 +1,50 @@
+/* Traditional document styling. Tailwind is used only for layout; these rules also work offline. */
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#111;font:16px/1.5 Arial,Helvetica,sans-serif}.site{max-width:1100px;margin:0 auto;padding:18px 22px}header{border-bottom:1px solid #aaa;padding-bottom:10px;margin-bottom:16px}header .brand{font-size:23px;font-weight:bold;color:#111;text-decoration:none}header p{margin:2px 0 0}.layout{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:start}nav{border-right:1px solid #bbb;padding-right:16px}nav ul{margin:5px 0 16px;padding-left:19px}nav li{margin:4px 0}nav a[aria-current=page]{font-weight:bold;color:#111}main{min-width:0}a{color:#245a96;text-decoration:underline}a:visited{color:#5b477a}a:focus-visible,summary:focus-visible{outline:2px solid #245a96;outline-offset:3px}h1,h2,h3,h4{color:#111;font-weight:bold;line-height:1.25}h1{font-size:27px;margin:0 0 14px}h2{font-size:21px;margin:24px 0 9px}h3{font-size:17px;margin:18px 0 7px}h4{font-size:16px;margin:12px 0 5px}p{margin:0 0 12px}ul,ol{margin:7px 0 14px;padding-left:26px}ul{list-style:disc}ol{list-style:decimal}li{margin:4px 0}dt{font-weight:bold;margin-top:10px}dd{margin:0 0 7px 20px}small,.muted{font-size:14px}.panel{margin:14px 0;padding:0;background:none;border:0}.panel h3{margin-top:12px}section.panel{border-top:1px solid #bbb;border-bottom:1px solid #bbb;padding-bottom:10px}details{margin:7px 0 13px}summary{cursor:pointer;color:#245a96;text-decoration:underline}details p{margin:7px 0 0 15px}.table-scroll{overflow-x:auto}table{border-collapse:collapse;margin:10px 0 16px;max-width:100%;font-size:15px}th,td{border:1px solid #aaa;padding:6px 9px;text-align:left;vertical-align:top}th{font-weight:bold;background:#f3f3f3}footer{border-top:1px solid #aaa;margin-top:25px;padding-top:12px;font-size:13px}footer p{margin-bottom:6px}.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #bbb;margin-top:20px;padding-top:12px}.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:white;padding:8px;z-index:10}sub,sup{font-size:.75em;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}.equation{margin:12px 0;padding:4px 12px;font-family:Arial,sans-serif;overflow-wrap:anywhere}pre{font-family:monospace;overflow:auto;white-space:pre}.formula{overflow-wrap:anywhere}hr{border:0;border-top:1px solid #aaa;margin:16px 0}@media(max-width:640px){.site{padding:12px 14px}.layout{display:block}nav{border-right:0;border-bottom:1px solid #aaa;padding:0 0 8px;margin-bottom:16px}nav ul{display:flex;flex-wrap:wrap;gap:4px 16px;padding:0;list-style:none;margin:4px 0}h1{font-size:24px}table{font-size:14px}th,td{padding:5px}}@media print{nav,header,.pager,.skip{display:none}.layout{display:block}.site{max-width:none;padding:0}a{color:#111}details{break-inside:avoid}}
+/* Native chapter tree and understated AI disclosure. */
+nav .chapter-tree{margin:10px 0 14px}nav .chapter-tree summary{font-size:14px;color:#245a96;text-decoration:none;line-height:1.4}nav .chapter-tree>summary{font-size:16px;font-weight:bold;color:#111}nav .chapter-tree details{margin:6px 0 6px 8px}nav .chapter-tree ul{display:block;list-style:none;margin:4px 0 8px 9px;padding-left:10px;border-left:1px solid #ccc}nav .chapter-tree li{margin:5px 0;font-size:14px;line-height:1.4}nav .chapter-tree a[aria-current=page]{color:#111;font-weight:bold}.ai-disclosure{display:flex;align-items:center;gap:9px;margin:12px 0 0;color:#444}.ai-disclosure svg{width:24px;height:24px;flex-shrink:0}.ai-disclosure strong{color:#222}.ai-disclosure span{display:block;font-size:12px;line-height:1.4}.chapter-lessons li{margin:8px 0}.lesson-reading{line-height:1.6}.lesson-reading p{max-width:78ch}.lesson-reading details p{margin-left:15px}@media(max-width:640px){nav .chapter-tree{margin-bottom:8px}nav .chapter-tree details{margin-left:12px}}
+course-header,course-navigation,course-footer{display:block;min-width:0}
+@media print{course-header,course-navigation{display:none}}
+main:focus{outline:none}
+
+/* Inline mathematical expressions and sequential chapter navigation. */
+.formula-inline{display:inline;background:var(--formula-bg);border:1px solid var(--formula-border);border-radius:5px;padding:.08em .38em;box-decoration-break:clone;-webkit-box-decoration-break:clone;overflow-wrap:anywhere;color:var(--formula-text);line-height:1.75}
+.equation{background:var(--formula-bg);color:var(--formula-text);border:1px solid var(--formula-border);border-radius:5px;width:fit-content;max-width:100%;padding:.3em .55em}
+.chapter-pager{display:block}.chapter-start{margin:0 0 14px}.chapter-start span{display:block;margin-top:5px;color:#444;font-size:14px}.lesson-start{display:inline-block;font-weight:bold;padding:5px 10px;border:1px solid #888;background:#f5f5f5;border-radius:2px}.lesson-start:hover{background:#eaeaea}.chapter-jump{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}
+@media print{.formula-inline,.equation{background:white;color:black}}
+
+/* Documentation-style math surfaces; no authored dark theme or forced light scheme. */
+:root{--formula-bg:#f4f4f5;--formula-text:#27272a;--formula-border:#898990}
+/* The chapter tree is a list entry within Course materials, not a second navigation section. */
+nav .chapter-menu{list-style:none;min-width:0}
+nav .chapter-menu>.chapter-tree{margin:4px 0 6px}
+nav .chapter-menu>.chapter-tree>summary{font-size:inherit;color:#245a96;font-weight:normal;text-decoration:underline}
+nav .chapter-tree summary:focus-visible{outline:2px solid #245a96;outline-offset:3px}
+@media(max-width:640px){nav .chapter-menu{flex-basis:100%}}
+/* Respect OS/browser high-contrast settings and allow extension/user styles to override colors. */
+@media(forced-colors:active){.formula-inline,.equation{background:Canvas;color:CanvasText;border-color:CanvasText}a:focus-visible,summary:focus-visible,nav .chapter-tree summary:focus-visible{outline-color:Highlight}}
+
+/* Native assignment controls; no authored dark theme. */
+course-practice{display:block}.generated-practice{margin:18px 0 24px;padding:0 0 14px;border-top:1px solid #aaa;border-bottom:1px solid #aaa}.practice-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.generated-practice button,.generated-practice select,.generated-practice input:not([type=radio]){font:inherit;color:#111;background:#fff;border:1px solid #767676;border-radius:4px;min-height:32px;padding:4px 8px;max-width:100%}.generated-practice button{background:#f4f4f5;cursor:pointer}.generated-practice select{min-width:0}.generated-practice :is(button,input,select):focus-visible{outline:2px solid #245a96;outline-offset:3px}.practice-question{border:0;border-bottom:1px solid #bbb;margin:14px 0;padding:8px 0 12px;min-width:0}.practice-question legend{font-weight:bold;max-width:100%;padding:0;overflow-wrap:anywhere}.practice-option{display:block;margin:6px 0;min-height:24px;cursor:pointer}.practice-option input{margin-right:5px}.practice-number{width:160px}.practice-feedback{margin:8px 0 0}.generated-practice [data-score]{margin:12px 0;font-weight:bold}.generated-practice [data-score]:focus{outline:2px solid #245a96;outline-offset:3px}@media(forced-colors:active){.generated-practice :is(button,input,select){color:ButtonText;background:ButtonFace;border-color:ButtonText}.generated-practice :is(button,input,select):focus-visible,.generated-practice [data-score]:focus{outline-color:Highlight}}@media print{.generated-practice{display:none}}
+
+/* Print the current generated set, without navigation or online controls. */
+.print-sheet{display:none}.print-controls{margin:12px 0}
+@media print{
+ @page{margin:16mm}
+ body.printing-generated{font:11pt/1.35 Arial,Helvetica,sans-serif;color:#000;background:#fff}
+ body.printing-generated > :not(.print-sheet){display:none!important}
+ body.printing-generated > .print-sheet{display:block!important;color:#000;background:#fff}
+ .print-sheet h1{font-size:19pt;margin:0 0 6pt;color:#000}.print-sheet h2{font-size:14pt;margin:0 0 9pt;color:#000}
+ .print-sheet p{margin:0 0 6pt}.print-questions{padding-left:23pt;margin:12pt 0}.print-questions>li{break-inside:avoid;page-break-inside:avoid;margin:0 0 15pt;padding-left:3pt}
+ .print-choices{list-style-type:upper-alpha;padding-left:24pt;margin:4pt 0}.print-choices li{margin:2pt 0}.print-work{height:36pt;border-bottom:1px solid #aaa}.print-answer{font-weight:normal}.print-attribution{font-size:9pt;border-top:1px solid #777;padding-top:8pt}
+}
+
+/* Print-only workflow: questions never appear in screen media. */
+.generated-practice button:disabled{opacity:.65;cursor:default}.generated-practice [data-notice]{margin-top:12px}.print-sheet{display:none!important}
+@media print{body.printing-generated>.print-sheet{display:block!important}.print-sheet{width:100%;max-width:none}.print-sheet .print-work{height:55pt}.print-sheet .print-choices{list-style-type:upper-alpha}.print-sheet .print-questions>li{orphans:3;widows:3}.print-sheet .print-answer{overflow-wrap:anywhere}}
+
+/* MathML uses native mathematical glyphs and layout; the box never overrides the math font. */
+math{font-family:math;font-size:1em;color:inherit;line-height:normal;vertical-align:baseline}
+.formula-inline{display:inline-block;vertical-align:middle;max-width:100%;overflow-x:auto;overflow-y:hidden;line-height:normal;padding:.13em .38em}
+.formula-inline math{display:inline-math;font-size:1em;white-space:nowrap}
+.equation:has(math){overflow-x:auto;max-width:100%}
+@media print{.formula-inline{overflow:visible;background:white;color:black}.print-sheet math{font-size:1em}.print-written{height:66pt}}
